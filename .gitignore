@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+models/*.part
+assets/sfx/*.wav
+assets/music/*.wav
+calibration.json
